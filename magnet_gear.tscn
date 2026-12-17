@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://jdhib3bqhmi2"]
+
+[ext_resource type="Script" uid="uid://ca7yct1t1wr1t" path="res://Scripts/gear.gd" id="1_aprws"]
+[ext_resource type="PackedScene" uid="uid://c77etpuotri7t" path="res://Scenes/floating_points.tscn" id="2_qxdib"]
+[ext_resource type="Texture2D" uid="uid://cjlgs32vbbaw4" path="res://Assets/Gears/Magnet gear.png" id="3_3l7xv"]
+
+[node name="magnet gear" type="Node2D" unique_id=183084330]
+script = ExtResource("1_aprws")
+teeth = 8
+gear_radius = 54
+points_per_rotation = 20
+floating_points = ExtResource("2_qxdib")
+sizebased = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1353244139]
+position = Vector2(-0.39104462, -0.29099083)
+texture = ExtResource("3_3l7xv")

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://l84s2oxbhvbp"]
+
+[ext_resource type="Script" uid="uid://ca7yct1t1wr1t" path="res://Scripts/gear.gd" id="1_iiy5f"]
+[ext_resource type="PackedScene" uid="uid://c77etpuotri7t" path="res://Scenes/floating_points.tscn" id="2_8akif"]
+[ext_resource type="Texture2D" uid="uid://po3rwtsm3l5x" path="res://Assets/Gears/Smol golden gear.png" id="2_cfj80"]
+
+[node name="smolgoldengear" type="Node2D" unique_id=1468057053]
+script = ExtResource("1_iiy5f")
+teeth = 4
+gear_radius = 35
+money_per_rotation = 0.5
+floating_points = ExtResource("2_8akif")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1175601830]
+texture = ExtResource("2_cfj80")

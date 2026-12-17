@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://k1mugqxc6a76"]
+
+[ext_resource type="Script" uid="uid://ca7yct1t1wr1t" path="res://Scripts/gear.gd" id="1_7erkn"]
+[ext_resource type="PackedScene" uid="uid://c77etpuotri7t" path="res://Scenes/floating_points.tscn" id="2_i1aws"]
+[ext_resource type="Texture2D" uid="uid://cxwn4nqibqm3e" path="res://Assets/Gears/Golden gear.png" id="2_ylbor"]
+
+[node name="goldengear" type="Node2D" unique_id=15753257]
+script = ExtResource("1_7erkn")
+teeth = 8
+gear_radius = 54
+money_per_rotation = 1.0
+floating_points = ExtResource("2_i1aws")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=56409685]
+texture = ExtResource("2_ylbor")

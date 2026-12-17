@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dv1ytx7gmduh6"]
+
+[ext_resource type="Script" uid="uid://ded3ytqom0tt3" path="res://Scripts/shop_item.gd" id="1_b8rhe"]
+[ext_resource type="Texture2D" uid="uid://bmt3pi6pooukh" path="res://Assets/Gears/Gear.png" id="1_wmysf"]
+
+[node name="Shop_item" type="Button" unique_id=361099224]
+texture_filter = 1
+custom_minimum_size = Vector2(70, 70)
+offset_left = -32.082024
+offset_top = -3.0242767
+offset_right = 52.154358
+offset_bottom = 71.01327
+focus_mode = 0
+flat = true
+script = ExtResource("1_b8rhe")
+
+[node name="Label" type="Label" parent="." unique_id=60251057]
+layout_mode = 0
+offset_left = 23.41922
+offset_top = -33.63028
+offset_right = 63.41922
+offset_bottom = -10.63028
+text = "Gear"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=382898960]
+position = Vector2(30.242615, 35.686325)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("1_wmysf")

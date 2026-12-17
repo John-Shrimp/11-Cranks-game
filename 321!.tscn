@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dxluiuah20h57"]
+
+[ext_resource type="Script" uid="uid://bdnw40hs6bw3q" path="res://321!.gd" id="1_5xndw"]
+
+[node name="321!" type="Node2D" unique_id=894638132]
+process_mode = 3
+z_index = 100
+script = ExtResource("1_5xndw")
+
+[node name="Timer" type="Timer" parent="." unique_id=1466644281]
+wait_time = 4.0
+one_shot = true
+
+[node name="Label" type="Label" parent="." unique_id=227176878]
+offset_left = -26.904602
+offset_top = -73.021515
+offset_right = 30.095398
+offset_bottom = 63.978485
+theme_override_font_sizes/font_size = 200
+text = "3"
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

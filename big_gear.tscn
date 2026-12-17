@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://chcpo6cxtasqf"]
+
+[ext_resource type="Script" uid="uid://ca7yct1t1wr1t" path="res://Scripts/gear.gd" id="1_2oytu"]
+[ext_resource type="Texture2D" uid="uid://b0e4fpyulqxk1" path="res://Assets/Gears/Big gear.png" id="1_rx3ct"]
+[ext_resource type="PackedScene" uid="uid://c77etpuotri7t" path="res://Scenes/floating_points.tscn" id="2_dr4hi"]
+
+[node name="Big gear" type="Node2D" unique_id=1958624477]
+texture_filter = 1
+script = ExtResource("1_2oytu")
+gear_ratio = 0.5
+teeth = 16
+gear_radius = 100
+points_per_rotation = 26
+floating_points = ExtResource("2_dr4hi")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1294670242]
+position = Vector2(-2.43042, 0.7595062)
+texture = ExtResource("1_rx3ct")

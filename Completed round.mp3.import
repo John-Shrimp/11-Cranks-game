@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cjce6xakynu4"
+path="res://.godot/imported/Completed round.mp3-48a3136b15f4a42e63e089a7f6917ea0.mp3str"
+
+[deps]
+
+source_file="res://Assets/Sound/Completed round.mp3"
+dest_files=["res://.godot/imported/Completed round.mp3-48a3136b15f4a42e63e089a7f6917ea0.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

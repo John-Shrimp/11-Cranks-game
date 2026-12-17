@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dbgg3yywd23m3"]
+
+[ext_resource type="Script" uid="uid://ca7yct1t1wr1t" path="res://Scripts/gear.gd" id="1_7vd1c"]
+[ext_resource type="Texture2D" uid="uid://bmt3pi6pooukh" path="res://Assets/Gears/Gear.png" id="1_b1vib"]
+[ext_resource type="PackedScene" uid="uid://c77etpuotri7t" path="res://Scenes/floating_points.tscn" id="2_1sowc"]
+
+[node name="Gear" type="Node2D" unique_id=136134738]
+script = ExtResource("1_7vd1c")
+teeth = 8
+gear_radius = 54
+points_per_rotation = 10
+floating_points = ExtResource("2_1sowc")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=743928344]
+texture = ExtResource("1_b1vib")

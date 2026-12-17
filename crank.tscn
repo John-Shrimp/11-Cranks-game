@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cxiq46nxmn836"]
+
+[ext_resource type="Script" uid="uid://bntfakacaq3yt" path="res://Scripts/crank.gd" id="1_wditd"]
+[ext_resource type="Texture2D" uid="uid://deywj8qemmcmp" path="res://Assets/Gears/Crank.png" id="2_tkptf"]
+[ext_resource type="AudioStream" uid="uid://bxy4udx8mtgq3" path="res://Assets/Sound/Gear spinning.mp3" id="3_tkptf"]
+
+[node name="Crank" type="Node2D" unique_id=1681659630]
+texture_filter = 1
+script = ExtResource("1_wditd")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=351852801]
+position = Vector2(-0.48153687, -0.48153687)
+texture = ExtResource("2_tkptf")
+
+[node name="Button" type="Button" parent="." unique_id=522201288]
+offset_left = 15.518463
+offset_top = -32.481537
+offset_right = 32.518463
+offset_bottom = -15.481537
+focus_mode = 0
+flat = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1010215064]
+stream = ExtResource("3_tkptf")
+volume_db = -80.0
+autoplay = true
+
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="button_up" from="Button" to="." method="_on_button_button_up"]

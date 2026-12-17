@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dfda4r7mfg0j1"]
+
+[ext_resource type="Script" uid="uid://ce6wer804kgr0" path="res://Scripts/you_lose!.gd" id="1_j54rp"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_k7u5v"]
+
+[node name="You lose!" type="Node2D" unique_id=1645576423]
+script = ExtResource("1_j54rp")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=2145404736]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(13634.012, 7304.1094)
+scale = Vector2(154851.8, 157519.95)
+mesh = SubResource("QuadMesh_k7u5v")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1850569888]
+
+[node name="Label" type="Label" parent="." unique_id=819942107]
+offset_left = -340.21082
+offset_top = -116.55365
+offset_right = 678.7892
+offset_bottom = 156.44635
+theme_override_font_sizes/font_size = 200
+text = "YOU LOSE!"

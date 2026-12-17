@@ -1,0 +1,145 @@
+[gd_scene format=3 uid="uid://ctmthivco7r1q"]
+
+[ext_resource type="Script" uid="uid://1xam0eor3opg" path="res://Scripts/you_win!.gd" id="1_17g2s"]
+[ext_resource type="Texture2D" uid="uid://do1pvgcnhe21s" path="res://Assets/shrimp.png" id="2_41rsv"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_k7u5v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xglpo"]
+atlas = ExtResource("2_41rsv")
+region = Rect2(0, 0, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sd2vn"]
+atlas = ExtResource("2_41rsv")
+region = Rect2(400, 0, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xgxnj"]
+atlas = ExtResource("2_41rsv")
+region = Rect2(800, 0, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5qitw"]
+atlas = ExtResource("2_41rsv")
+region = Rect2(1200, 0, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0dhhm"]
+atlas = ExtResource("2_41rsv")
+region = Rect2(1600, 0, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rygwn"]
+atlas = ExtResource("2_41rsv")
+region = Rect2(0, 400, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qitim"]
+atlas = ExtResource("2_41rsv")
+region = Rect2(400, 400, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h1ujw"]
+atlas = ExtResource("2_41rsv")
+region = Rect2(800, 400, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ekfm"]
+atlas = ExtResource("2_41rsv")
+region = Rect2(1200, 400, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hyr5i"]
+atlas = ExtResource("2_41rsv")
+region = Rect2(1600, 400, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_21bfg"]
+atlas = ExtResource("2_41rsv")
+region = Rect2(0, 800, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dwqq4"]
+atlas = ExtResource("2_41rsv")
+region = Rect2(400, 800, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1sbfa"]
+atlas = ExtResource("2_41rsv")
+region = Rect2(800, 800, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j2r8l"]
+atlas = ExtResource("2_41rsv")
+region = Rect2(1200, 800, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t28ss"]
+atlas = ExtResource("2_41rsv")
+region = Rect2(1600, 800, 400, 400)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_k7u5v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xglpo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sd2vn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xgxnj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5qitw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0dhhm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rygwn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qitim")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h1ujw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ekfm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hyr5i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_21bfg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dwqq4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1sbfa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j2r8l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t28ss")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 16.0
+}]
+
+[node name="you_win!" type="Node2D" unique_id=1795266863]
+script = ExtResource("1_17g2s")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1250927726]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-3510.1992, -3151.8965)
+scale = Vector2(144020.6, 83297.2)
+mesh = SubResource("QuadMesh_k7u5v")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=37278400]
+position = Vector2(-3.526245, 128.90161)
+scale = Vector2(0.6728485, 0.6728485)
+sprite_frames = SubResource("SpriteFrames_k7u5v")
+autoplay = "default"
+frame_progress = 0.725012
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1497193010]
+
+[node name="Label" type="Label" parent="." unique_id=990673725]
+offset_left = -304.81897
+offset_top = -289.93054
+offset_right = 578.181
+offset_bottom = -16.930542
+theme_override_font_sizes/font_size = 200
+text = "YOU WIN"

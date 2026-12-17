@@ -1,0 +1,317 @@
+[gd_scene format=3 uid="uid://bpwg3uxhvm5vy"]
+
+[ext_resource type="Script" uid="uid://unvevkuym1a" path="res://Scripts/main.gd" id="1_50ct6"]
+[ext_resource type="PackedScene" uid="uid://dbgg3yywd23m3" path="res://Scenes/gear.tscn" id="1_r5l72"]
+[ext_resource type="PackedScene" uid="uid://cxiq46nxmn836" path="res://Scenes/crank.tscn" id="2_50ct6"]
+[ext_resource type="Script" uid="uid://gwi2pfy3al8j" path="res://Scripts/score.gd" id="3_50ct6"]
+[ext_resource type="PackedScene" uid="uid://dcprhuf1ym4j5" path="res://Scenes/dead_end_gear.tscn" id="3_gfwg5"]
+[ext_resource type="PackedScene" uid="uid://b1eidixgf2q3j" path="res://Scenes/smol_gear.tscn" id="3_hb2xm"]
+[ext_resource type="PackedScene" uid="uid://chcpo6cxtasqf" path="res://Scenes/big_gear.tscn" id="4_040rt"]
+[ext_resource type="PackedScene" uid="uid://cjfj0cynlslxs" path="res://Scenes/inventory_item.tscn" id="4_ibmi3"]
+[ext_resource type="PackedScene" uid="uid://cmoqndv51r0l3" path="res://Scenes/smol_dead_end_gear.tscn" id="4_wr57j"]
+[ext_resource type="PackedScene" uid="uid://cdnajo3yuag62" path="res://Scenes/big_dead_end_gear.tscn" id="5_i3nh0"]
+[ext_resource type="PackedScene" uid="uid://k1mugqxc6a76" path="res://Scenes/goldengear.tscn" id="5_soh27"]
+[ext_resource type="Texture2D" uid="uid://bmt3pi6pooukh" path="res://Assets/Gears/Gear.png" id="5_tnimv"]
+[ext_resource type="Texture2D" uid="uid://solnsk4q2yha" path="res://Assets/Gears/Smol gear.png" id="6_4qg1e"]
+[ext_resource type="PackedScene" uid="uid://l84s2oxbhvbp" path="res://Scenes/smolgoldengear.tscn" id="6_733rx"]
+[ext_resource type="PackedScene" uid="uid://dxluiuah20h57" path="res://Scenes/321!.tscn" id="6_x033f"]
+[ext_resource type="PackedScene" uid="uid://dv1ytx7gmduh6" path="res://Scenes/shop_item.tscn" id="7_4qg1e"]
+[ext_resource type="PackedScene" uid="uid://bqxd62jxovxn1" path="res://Scenes/biggoldengear.tscn" id="7_kmsc6"]
+[ext_resource type="Script" uid="uid://bhor8oehw7as5" path="res://Scripts/ready.gd" id="7_oho3u"]
+[ext_resource type="Script" uid="uid://clr4d8ry5hcmf" path="res://Scripts/timer.gd" id="7_rdbpf"]
+[ext_resource type="Texture2D" uid="uid://b0e4fpyulqxk1" path="res://Assets/Gears/Big gear.png" id="8_dhrl2"]
+[ext_resource type="Script" uid="uid://ccfy4b5aa2712" path="res://Scripts/screenwipe.gd" id="9_d3awe"]
+[ext_resource type="Shader" uid="uid://c3fsd6rb0u7ag" path="res://Scripts/screenwipe.gdshader" id="9_yglu3"]
+[ext_resource type="Texture2D" uid="uid://yv7ptefdg5eu" path="res://Assets/Trinkets/High voltage transformer.png" id="10_i0miu"]
+[ext_resource type="PackedScene" uid="uid://dswkg2moy5go7" path="res://Scenes/big_magnet_gear.tscn" id="11_q710u"]
+[ext_resource type="Texture2D" uid="uid://cxwn4nqibqm3e" path="res://Assets/Gears/Golden gear.png" id="12_ajhoy"]
+[ext_resource type="PackedScene" uid="uid://dnty6oasdnvyw" path="res://Scenes/smol_magnet_gear.tscn" id="12_erjec"]
+[ext_resource type="PackedScene" uid="uid://jdhib3bqhmi2" path="res://Scenes/magnet_gear.tscn" id="13_3ftig"]
+[ext_resource type="Texture2D" uid="uid://po3rwtsm3l5x" path="res://Assets/Gears/Smol golden gear.png" id="13_68bto"]
+[ext_resource type="Texture2D" uid="uid://qa58td053t55" path="res://Assets/Gears/Big golden gear.png" id="14_bbo1y"]
+[ext_resource type="Texture2D" uid="uid://jd0wtk3xrpw6" path="res://Assets/Gears/Dead end gear.png" id="16_a7gbq"]
+[ext_resource type="Texture2D" uid="uid://c61j4xwjw4gf5" path="res://Assets/Gears/Big magnet gear.png" id="16_vvdtb"]
+[ext_resource type="Texture2D" uid="uid://dpo0mr6c6i7fo" path="res://Assets/Trinkets/Lubricant.png" id="17_68bto"]
+[ext_resource type="Texture2D" uid="uid://dnlrf43jykluh" path="res://Assets/Gears/Smol magnet gear.png" id="17_x0by6"]
+[ext_resource type="Texture2D" uid="uid://bgwlye24ik24s" path="res://Assets/Trinkets/Cracked teeth.png" id="18_bbo1y"]
+[ext_resource type="Texture2D" uid="uid://cjlgs32vbbaw4" path="res://Assets/Gears/Magnet gear.png" id="18_hm82j"]
+[ext_resource type="Texture2D" uid="uid://dqr8l2tmqdsbl" path="res://Assets/Gears/Smol dead end gear.png" id="19_j73q4"]
+[ext_resource type="Texture2D" uid="uid://bsj28r6s5qh5g" path="res://Assets/Trinkets/Efficiency incentive.png" id="19_t5jks"]
+[ext_resource type="Texture2D" uid="uid://cmsgwpasxdeg" path="res://Assets/Trinkets/Hurry!.png" id="20_6lcgy"]
+[ext_resource type="Texture2D" uid="uid://csh5qgh754mhw" path="res://Assets/Gears/Big dead end gear.png" id="20_i3nh0"]
+[ext_resource type="AudioStream" uid="uid://c1ima23n5hj3j" path="res://Assets/Sound/Blip.mp3" id="35_u0lyl"]
+[ext_resource type="AudioStream" uid="uid://cjce6xakynu4" path="res://Assets/Sound/Completed round.mp3" id="36_jhmbd"]
+[ext_resource type="AudioStream" uid="uid://gnrcmlwhqe4a" path="res://Assets/Sound/Ding.mp3" id="37_u0lyl"]
+[ext_resource type="AudioStream" uid="uid://r6b46fjopucn" path="res://Assets/Sound/Pickup.mp3" id="41_3ftig"]
+[ext_resource type="AudioStream" uid="uid://c68pulfadh7n5" path="res://Assets/Sound/Place.mp3" id="42_fl2ve"]
+[ext_resource type="AudioStream" uid="uid://crqlp1b0karsd" path="res://Assets/Sound/Shop purchase.mp3" id="42_jhmbd"]
+[ext_resource type="AudioStream" uid="uid://bpvwu2un25u1g" path="res://Assets/Sound/Music.mp3" id="45_ftqh6"]
+[ext_resource type="Texture2D" uid="uid://ced4fek4ydnwm" path="res://Assets/Background.jpeg" id="46_2uyjv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u0lyl"]
+bg_color = Color(0.18359044, 0.18359047, 0.18359032, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2uyjv"]
+bg_color = Color(1, 0, 0, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sb422"]
+shader = ExtResource("9_yglu3")
+shader_parameter/progress = 0.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_k7u5v"]
+
+[node name="Main" type="Node2D" unique_id=1544664153]
+texture_filter = 1
+script = ExtResource("1_50ct6")
+gear = ExtResource("1_r5l72")
+dead_end_gear = ExtResource("3_gfwg5")
+smol_dead_end_gear = ExtResource("4_wr57j")
+big_dead_end_gear = ExtResource("5_i3nh0")
+smolgear = ExtResource("3_hb2xm")
+biggear = ExtResource("4_040rt")
+goldengear = ExtResource("5_soh27")
+smolgoldengear = ExtResource("6_733rx")
+biggoldengear = ExtResource("7_kmsc6")
+bigmagnetgear = ExtResource("11_q710u")
+smolmagnetgear = ExtResource("12_erjec")
+magnetgear = ExtResource("13_3ftig")
+inventory_item = ExtResource("4_ibmi3")
+gearsprite = ExtResource("5_tnimv")
+smolgearsprite = ExtResource("6_4qg1e")
+biggearsprite = ExtResource("8_dhrl2")
+goldengearsprite = ExtResource("12_ajhoy")
+bigmagnetgearsprite = ExtResource("16_vvdtb")
+smolmagnetgearsprite = ExtResource("17_x0by6")
+magnetgearsprite = ExtResource("18_hm82j")
+smolgoldengearsprite = ExtResource("13_68bto")
+biggoldengearsprite = ExtResource("14_bbo1y")
+dead_end_gear_sprite = ExtResource("16_a7gbq")
+smol_dead_end_gear_sprite = ExtResource("19_j73q4")
+big_dead_end_gear_sprite = ExtResource("20_i3nh0")
+shop_item = ExtResource("7_4qg1e")
+highvoltagetransformersprite = ExtResource("10_i0miu")
+lubricatedbearingssprite = ExtResource("17_68bto")
+crackedteethsprite = ExtResource("18_bbo1y")
+efficiencyincentivesprite = ExtResource("19_t5jks")
+hurrysprite = ExtResource("20_6lcgy")
+
+[node name="Tutorial 3" type="Label" parent="." unique_id=1362851234]
+visible = false
+z_index = 4096
+offset_left = 81.97998
+offset_top = -18.690826
+offset_right = 444.97998
+offset_bottom = 30.309174
+text = "This is the shop! You can purchase new
+gears and trinkets to help you get more points!"
+
+[node name="Crank" parent="." unique_id=1681659630 groups=["installed_gears"] instance=ExtResource("2_50ct6")]
+position = Vector2(42.835175, -5.1069183)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=950330749]
+position = Vector2(47.737915, 0.83750916)
+
+[node name="Score" type="Label" parent="." unique_id=146563509]
+offset_left = 286.78006
+offset_top = -294.48105
+offset_right = 326.78006
+offset_bottom = -271.48105
+text = "0"
+script = ExtResource("3_50ct6")
+
+[node name="Pointssound" type="AudioStreamPlayer2D" parent="Score" unique_id=411050155]
+stream = ExtResource("35_u0lyl")
+volume_db = 5.0
+
+[node name="Timer" type="Node2D" parent="." unique_id=838049093]
+script = ExtResource("7_rdbpf")
+
+[node name="Timer" type="Timer" parent="Timer" unique_id=1296121341]
+wait_time = 15.0
+one_shot = true
+
+[node name="Label" type="Label" parent="Timer" unique_id=2083848248]
+offset_left = 539.9475
+offset_top = -292.058
+offset_right = 603.9475
+offset_bottom = -257.058
+theme_override_font_sizes/font_size = 25
+text = "15.00"
+
+[node name="Quota" type="Label" parent="Timer" unique_id=835353595]
+offset_left = 432.25607
+offset_top = -285.00357
+offset_right = 472.25607
+offset_bottom = -262.00357
+text = "999"
+
+[node name="Money" type="Label" parent="Timer" unique_id=1029545399]
+z_index = 4096
+offset_left = 566.63135
+offset_top = 289.01016
+offset_right = 606.63135
+offset_bottom = 312.01016
+text = "$50"
+
+[node name="Completedround" type="AudioStreamPlayer2D" parent="Timer" unique_id=1638917387]
+stream = ExtResource("36_jhmbd")
+
+[node name="RoundCounter" type="Label" parent="Timer" unique_id=343359058]
+offset_left = 343.74823
+offset_top = 245.55997
+offset_right = 383.7482
+offset_bottom = 268.55997
+
+[node name="Quotabar" type="ProgressBar" parent="Timer" unique_id=1038498832]
+offset_left = 294.04242
+offset_top = -241.21799
+offset_right = 592.5337
+offset_bottom = -214.21799
+theme_override_styles/background = SubResource("StyleBoxFlat_u0lyl")
+theme_override_styles/fill = SubResource("StyleBoxFlat_2uyjv")
+show_percentage = false
+
+[node name="Quotasound" type="AudioStreamPlayer2D" parent="Timer" unique_id=2013550975]
+stream = ExtResource("37_u0lyl")
+volume_db = 20.0
+
+[node name="Ready?" type="Button" parent="." unique_id=144979818]
+offset_left = 335.27042
+offset_top = 280.19064
+offset_right = 440.27042
+offset_bottom = 311.19064
+focus_mode = 0
+text = "Start round?"
+script = ExtResource("7_oho3u")
+
+[node name="321!" parent="Ready?" unique_id=894638132 instance=ExtResource("6_x033f")]
+visible = false
+position = Vector2(-305.05457, -317.98694)
+
+[node name="Screenwipe" type="MeshInstance2D" parent="." unique_id=1640582508]
+modulate = Color(0, 0, 0, 1)
+z_index = 100
+material = SubResource("ShaderMaterial_sb422")
+position = Vector2(45.237495, 2.685936)
+scale = Vector2(1271.1782, 770.8252)
+mesh = SubResource("QuadMesh_k7u5v")
+script = ExtResource("9_d3awe")
+
+[node name="Nextround" type="Button" parent="." unique_id=889140511]
+visible = false
+z_index = 100
+offset_left = -24.525986
+offset_top = 102.20416
+offset_right = 118.07141
+offset_bottom = 138.20416
+theme_override_font_sizes/font_size = 20
+text = "Next round?"
+
+[node name="Label" type="Label" parent="." unique_id=976038657]
+offset_left = 552.6771
+offset_top = -314.46777
+offset_right = 592.6771
+offset_bottom = -291.46777
+text = "Time"
+
+[node name="Label2" type="Label" parent="." unique_id=1321023035]
+offset_left = 423.07074
+offset_top = -314.71326
+offset_right = 472.07074
+offset_bottom = -291.71326
+text = "Quota"
+
+[node name="Label3" type="Label" parent="." unique_id=915327763]
+offset_left = 284.96823
+offset_top = -318.23605
+offset_right = 333.96823
+offset_bottom = -295.23605
+text = "Score"
+
+[node name="Tutorial 1" type="Label" parent="." unique_id=1994143732]
+offset_left = -75.72127
+offset_top = 75.405594
+offset_right = 249.27873
+offset_bottom = 132.4056
+text = "Try placing a gear next to the crank!
+Push LMB to pick it up, and again to 
+place it!"
+
+[node name="Tutorial 2" type="Label" parent="." unique_id=67271987]
+visible = false
+offset_left = -75.51606
+offset_top = 74.58478
+offset_right = 249.48395
+offset_bottom = 171.58478
+text = "Once you place the gear down (LMB),
+push the start round button and 
+get ready to crank by holding LMB on 
+the red handle and rotating your
+cursor around the gear!"
+
+[node name="Shop" type="Control" parent="." unique_id=160394996]
+z_index = 4096
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Items" type="HBoxContainer" parent="Shop" unique_id=1144661414]
+layout_mode = 0
+offset_left = -402.12628
+offset_top = -151.39374
+offset_right = -362.12628
+offset_bottom = -111.39374
+
+[node name="Trinketitems" type="HBoxContainer" parent="Shop" unique_id=981761101]
+layout_mode = 0
+offset_left = -404.04434
+offset_top = 18.678467
+offset_right = -364.04434
+offset_bottom = 58.678467
+
+[node name="Inventory" type="HBoxContainer" parent="." unique_id=978991880]
+offset_left = -507.25732
+offset_top = 211.17566
+offset_right = -300.05243
+offset_bottom = 292.60617
+
+[node name="Trinkets" type="HBoxContainer" parent="." unique_id=327634845]
+offset_left = -497.1484
+offset_top = -283.51965
+offset_right = -168.72763
+offset_bottom = -233.51967
+
+[node name="BuildTopLeft" type="Marker2D" parent="." unique_id=1315057430]
+position = Vector2(-484.4323, -174.79517)
+
+[node name="BuildBottomRight" type="Marker2D" parent="." unique_id=1297694106]
+position = Vector2(575.9919, 208.08972)
+
+[node name="PickupSound" type="AudioStreamPlayer2D" parent="." unique_id=1164046324]
+stream = ExtResource("41_3ftig")
+
+[node name="Buysound" type="AudioStreamPlayer2D" parent="." unique_id=1108953974]
+stream = ExtResource("42_jhmbd")
+
+[node name="PlacementSound" type="AudioStreamPlayer2D" parent="." unique_id=6732652]
+stream = ExtResource("42_fl2ve")
+
+[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=1926223719]
+process_mode = 3
+stream = ExtResource("45_ftqh6")
+volume_db = -10.0
+autoplay = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=484622919]
+modulate = Color(0.49354547, 0.49354553, 0.49354553, 1)
+z_index = -100
+position = Vector2(29.186203, 5.415783)
+rotation = -1.5707964
+scale = Vector2(1.777112, 1.7771119)
+texture = ExtResource("46_2uyjv")
+
+[connection signal="nextround" from="Timer" to="Screenwipe" method="_on_timer_nextround"]
+[connection signal="timeout" from="Timer/Timer" to="Timer" method="_on_timer_timeout"]
+[connection signal="pressed" from="Ready?" to="Ready?" method="_on_pressed"]
+[connection signal="pressed" from="Nextround" to="Screenwipe" method="_on_nextround_pressed"]

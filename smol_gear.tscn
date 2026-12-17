@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b1eidixgf2q3j"]
+
+[ext_resource type="Texture2D" uid="uid://solnsk4q2yha" path="res://Assets/Gears/Smol gear.png" id="1_d53bn"]
+[ext_resource type="Script" uid="uid://ca7yct1t1wr1t" path="res://Scripts/gear.gd" id="1_fox6i"]
+[ext_resource type="PackedScene" uid="uid://c77etpuotri7t" path="res://Scenes/floating_points.tscn" id="2_krskq"]
+
+[node name="Smol gear" type="Node2D" unique_id=542486921]
+texture_filter = 1
+script = ExtResource("1_fox6i")
+teeth = 4
+gear_radius = 35
+points_per_rotation = 4
+floating_points = ExtResource("2_krskq")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1533235601]
+position = Vector2(-0.37514496, -0.37514305)
+texture = ExtResource("1_d53bn")

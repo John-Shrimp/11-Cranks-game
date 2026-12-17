@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cdnajo3yuag62"]
+
+[ext_resource type="Script" uid="uid://ca7yct1t1wr1t" path="res://Scripts/gear.gd" id="1_bxpn5"]
+[ext_resource type="PackedScene" uid="uid://c77etpuotri7t" path="res://Scenes/floating_points.tscn" id="2_n61w6"]
+[ext_resource type="Texture2D" uid="uid://csh5qgh754mhw" path="res://Assets/Gears/Big dead end gear.png" id="3_w3xwx"]
+
+[node name="Big dead end gear" type="Node2D" unique_id=183084330]
+script = ExtResource("1_bxpn5")
+teeth = 16
+gear_radius = 100
+points_per_rotation = 24
+dead_end = true
+floating_points = ExtResource("2_n61w6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1353244139]
+texture = ExtResource("3_w3xwx")
